@@ -1,0 +1,15 @@
+Alias name: androiddebugkey
+Creation date: 02-Jan-2026
+Entry type: PrivateKeyEntry
+Certificate chain length: 1
+Certificate[1]:
+Owner: C=US, O=Android, CN=Android Debug
+Issuer: C=US, O=Android, CN=Android Debug
+Serial number: 1
+Valid from: Fri Jan 02 23:16:48 IST 2026 until: Sun Dec 26 23:16:48 IST 2055
+Certificate fingerprints:
+	 SHA1: 3B:9B:C9:E6:7C:39:0E:3A:5B:2C:1E:C9:E8:43:EE:F1:26:5A:E5:C6
+	 SHA256: F3:8B:03:88:CC:0C:FB:2E:02:E9:90:72:80:97:1B:92:A0:55:13:EA:B0:87:32:A4:60:A5:31:87:62:05:9D:20
+Signature algorithm name: SHA256withRSA
+Subject Public Key Algorithm: 2048-bit RSA key
+Version: 1
